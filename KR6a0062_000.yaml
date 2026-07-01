@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6a0062/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 新歲經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0062.xml
+    old_id: T01n0062
+hash: sha256:410d694211d4d1de6ac7e3d1d93bfda85fff5cc74462c26a4ccd42cb4ce5888e
