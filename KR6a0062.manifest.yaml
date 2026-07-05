@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6a0062_000.yaml, hash: 'sha256:410d694211d4d1de6ac7e3d1d93bfda85fff5cc74462c26a4ccd42cb4ce5888e'}
-  - {seq: 1, filename: KR6a0062_001.yaml, hash: 'sha256:efc6f3d5f08db7f5c5fa0a08528fc4c345b0b0ef8546196de5b19c1cb9336a54'}
+  - {seq: 1, filename: KR6a0062_001.yaml, hash: 'sha256:b17d7e603d334759551d969ddb269dd267f5672505d6f93fd1a20cc93df7ec74'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6a0062_001.markers.yaml, hash: 'sha256:a8a6035ce768a5065ba880ed310aab0c1326825c656d0995f0f36a503f4e8037'}
+  - {seq: 0, role: markers, filename: assets/KR6a0062_000.markers.yaml, hash: 'sha256:f1ba7e3f4a158ba0f2a82fc7ba5a86bb2d35815c56686233bf4d46df97c09d57'}
+  - {seq: 1, role: markers, filename: assets/KR6a0062_001.markers.yaml, hash: 'sha256:f9190603e79b3b669eab045bc94d8c5f7efab5207f0678fa6377e15323d02978'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 佛說新歲經
   type: juan
   level: 1
-hash: sha256:4bb6cea4af8dc722beb919e21099da417ac5f7053be7da142f20633a5e792302
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:720f53c836a060f57141a8cc9277e661f9b6f4773ab724e6c3606ced8b8793a7
