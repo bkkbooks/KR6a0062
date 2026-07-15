@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6a0062/v1
 canonical_location: https://kanripo.org/bkk/KR6a0062/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 新歲經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6a0062_000.yaml, hash: 'sha256:410d694211d4d1de6ac7e3d1d93bfda85fff5cc74462c26a4ccd42cb4ce5888e'}
-  - {seq: 1, filename: KR6a0062_001.yaml, hash: 'sha256:b17d7e603d334759551d969ddb269dd267f5672505d6f93fd1a20cc93df7ec74'}
+  - {seq: 1, filename: KR6a0062_001.yaml, hash: 'sha256:605781afb4163d364b309eead0417e9c664ce6ed80c077a842936335f8bce7e9'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6a0062_000.markers.yaml, hash: 'sha256:f1ba7e3f4a158ba0f2a82fc7ba5a86bb2d35815c56686233bf4d46df97c09d57'}
-  - {seq: 1, role: markers, filename: assets/KR6a0062_001.markers.yaml, hash: 'sha256:f9190603e79b3b669eab045bc94d8c5f7efab5207f0678fa6377e15323d02978'}
+  - {seq: 1, role: markers, filename: assets/KR6a0062_001.markers.yaml, hash: 'sha256:63f4377ac1ed150eb05df3d891e1367e01b2688551bf291ff0a39b8e45893005'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 佛說新歲經
   type: juan
   level: 1
-hash: sha256:720f53c836a060f57141a8cc9277e661f9b6f4773ab724e6c3606ced8b8793a7
+hash: sha256:51cbd0d5efb065922c84949180949b66c0b9b9a19163eb0f74b0125d1003b171
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
