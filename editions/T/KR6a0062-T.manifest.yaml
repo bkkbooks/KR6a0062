@@ -22,7 +22,7 @@ assets:
   - {seq: 0, filename: KR6a0062_000-T.yaml, hash: 'sha256:410d694211d4d1de6ac7e3d1d93bfda85fff5cc74462c26a4ccd42cb4ce5888e'}
   - {seq: 1, filename: KR6a0062_001-T.yaml, hash: 'sha256:b17d7e603d334759551d969ddb269dd267f5672505d6f93fd1a20cc93df7ec74'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0062_000-T.markers.yaml, hash: 'sha256:6df5887bfb3738b09eb5388bf1371fa89b82b1041220dc977a5e8f94601031f4'}
+  - {seq: 0, role: markers, filename: assets/KR6a0062_000-T.markers.yaml, hash: 'sha256:a1625d77036ad2f0287c1af555d16478a10875e365304b8c73322721bc76bf8f'}
   - {seq: 1, role: markers, filename: assets/KR6a0062_001-T.markers.yaml, hash: 'sha256:6a1d4e5f6c00a37fffd6d23aef73a30cea8d37c653aafdb74f7d46933f173eee'}
 table_of_contents:
 - ref:
@@ -35,4 +35,4 @@ table_of_contents:
   label: 佛說新歲經
   type: juan
   level: 1
-hash: sha256:a2e9ab8a7ea6b1f09210051ed3ff7b5730f8772a4afaa12aa05590ab48fcc7c0
+hash: sha256:175e60daa18a23bbc7d6a683cbfc7dd7dddcba8ec5a05d82959b2b338d8b54be
